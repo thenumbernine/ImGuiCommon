@@ -1,6 +1,6 @@
-### ImGui wrapper for ImGui, SDL3, and OpenGL3
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+### ImGui wrapper for ImGui, SDL3, and OpenGL3
 
 Uses cimgui v1.91.9dock / imgui v1.91.9-docking
 
